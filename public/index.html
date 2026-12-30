@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cockpit</title>
+</head>
+<body>
+
+    <h1>Mini-Cockpit</h1>
+
+    <p id="anzahlOff"></p>
+    <p id="anzahlOn"></p>
+
+    <table>
+        <thead>
+            <tr><th>Name</th><th>Status</th><th>Stück</th><th></th><th></th></tr>
+        </thead>
+        <tbody id="tabelle"></tbody>
+    </table>
+    <br>
+    <form id="formular">
+        <input id="name" placeholder="Name" required>
+            <select id="status">
+                <option value="online">online</option>
+                <option value="offline">offline</option>
+            </select>
+        <input id="stueck" type="number" min="0" placeholder="Stück" required>
+        <button>Hinzufügen</button>
+    </form>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
